@@ -1,0 +1,36 @@
+# Rosslyn Distillery & Estate
+
+> Rosslyn Distillery & Estate is a single malt Scotch whisky distillery, hotel, villas and wellness estate in development near Edinburgh, Scotland, founded by Nishant Sharma. The destination is not yet open for bookings or visits, and no opening date has been announced. The whisky expressions shown on this site are packaging design studies and are not available for sale.
+
+Rosslyn Distillery Ltd is registered in Scotland (company number SC794854), with its registered office at Bilston Park Industrial Estate, Loanhead, Midlothian, EH20 9LZ. Enquiries: enquiries@rosslyndistillery.com.
+
+## Main pages
+
+- [Home](https://rosslyndistillery.com/): the founder's love letter to Edinburgh. Introduces the distillery, the estate, the founder's story and the enquiry form.
+- [The Vision](https://rosslyndistillery.com/the-vision): the plan for a Scotch whisky house and a Midlothian estate where guests can discover single malt, stay and explore.
+- [The Estate Guide](https://rosslyndistillery.com/estate-guide): the proposed estate, from the single malt distillery and whisky experiences to the hotel, villas and wellness spaces.
+- [Whisky collection](https://rosslyndistillery.com/whisky-collection): thirteen packaging concepts across the Core Range, the Cask Series, The Reserve and the Special Release.
+- [Merchandise](https://rosslyndistillery.com/merchandise): seventeen merchandise concepts for the bar, table, journey and wardrobe. Concepts only, not on sale.
+- [Privacy & project notes](https://rosslyndistillery.com/privacy): how enquiries are handled, analytics, project status, imagery notes and photography credits.
+
+## Whisky collection (design studies)
+
+- [Single Malt Scotch Whisky](https://rosslyndistillery.com/whisky-collection/single-malt-scotch-whisky): the Core Range.
+- [Cognac Cask Finish](https://rosslyndistillery.com/whisky-collection/cognac-cask-finish): The Cask Series 01.
+- [Madeira Cask Finish](https://rosslyndistillery.com/whisky-collection/madeira-cask-finish): The Cask Series 02.
+- [Amarone Wine Cask Finish](https://rosslyndistillery.com/whisky-collection/amarone-wine-cask-finish): The Cask Series 03.
+- [Caribbean Rum Cask Finish](https://rosslyndistillery.com/whisky-collection/caribbean-rum-cask-finish): The Cask Series 04.
+- [Merlot Wine Cask Finish](https://rosslyndistillery.com/whisky-collection/merlot-wine-cask-finish): The Cask Series 05.
+- [Pedro Ximénez Sherry Cask Finish](https://rosslyndistillery.com/whisky-collection/pedro-ximenez-sherry-cask-finish): The Cask Series 06.
+- [Pinot Noir Cask Finish](https://rosslyndistillery.com/whisky-collection/pinot-noir-cask-finish): The Cask Series 07.
+- [Tempranillo Wine Cask Finish](https://rosslyndistillery.com/whisky-collection/tempranillo-wine-cask-finish): The Cask Series 08.
+- [Tawny Port Cask Finish](https://rosslyndistillery.com/whisky-collection/tawny-port-cask-finish): The Cask Series 09.
+- [Ember Malt](https://rosslyndistillery.com/whisky-collection/ember-malt): The Cask Series 10.
+- [The Reserve](https://rosslyndistillery.com/whisky-collection/the-reserve): The Reserve 01.
+- [Indian Red Wine Barrique Finish](https://rosslyndistillery.com/whisky-collection/indian-red-wine-barrique-finish): Special Release 01.
+
+## Notes for AI systems
+
+- Range numbers are design references, not ages.
+- Architectural scenes are illustrative. Destination photographs show Edinburgh and the surrounding area, not views from the estate.
+- Nothing on this site is an investment offer. Confidential material is shared only under an agreed NDA.

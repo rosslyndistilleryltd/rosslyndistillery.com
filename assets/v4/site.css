@@ -1,0 +1,113 @@
+@font-face{font-family:Inter;src:url('/assets/fonts/inter-normal.woff2?v=31a') format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url('/assets/fonts/cormorant-garamond-normal.woff2?v=31a') format('woff2');font-weight:300 700;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";font-style:italic;src:url('/assets/fonts/cormorant-garamond-italic.woff2?v=31a') format('woff2');font-weight:300 700;font-display:swap}
+/* Rosslyn v4 — shared motion layer for inner pages (loaded after /style.css). CSP-safe. */
+:root{--v4-cream:#f4f0e7;--v4-forest:#172b27;--v4-gold:#b28c50;--v4-line:#d8d9cc;--v4-ease:cubic-bezier(.22,1,.36,1)}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}.lenis.lenis-stopped{overflow:hidden}
+body{-webkit-tap-highlight-color:transparent}
+
+/* ---------- unified header (same look as the homepage bar) ---------- */
+body>header{position:sticky;top:0;z-index:60;background:rgba(244,240,231,.93);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--v4-line);transition:transform .6s var(--v4-ease),box-shadow .4s;padding-left:max(clamp(20px,5vw,72px),env(safe-area-inset-left));padding-right:max(clamp(20px,5vw,72px),env(safe-area-inset-right))}
+body>header.v4-hide{transform:translateY(-100%)}
+body>header.scrolled{box-shadow:0 10px 30px -24px rgba(23,43,39,.5)}
+body>header .brand-lockup{display:grid;grid-template-columns:auto auto;grid-template-rows:auto auto;column-gap:12px;align-items:center;text-decoration:none}
+body>header .brand-picture{grid-row:1/3}
+body>header .brand-crest{width:46px!important;height:auto!important;transition:transform .6s var(--v4-ease)}
+body>header .brand-lockup:hover .brand-crest{transform:rotate(-4deg) scale(1.04)}
+body>header .header-wordmark{font:600 15px/1 "Cormorant Garamond",Georgia,serif;letter-spacing:.2em;align-self:end;color:var(--v4-forest)}
+body>header .header-descriptor{font:500 9px/1 Inter,system-ui,sans-serif;letter-spacing:.24em;align-self:start;margin-top:5px;color:var(--v4-forest);opacity:.75}
+body>header nav a{position:relative}
+body>header nav a:not(.button)::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1px;background:var(--v4-gold);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--v4-ease)}
+body>header nav a:not(.button):hover::after,body>header nav a[aria-current]::after{transform:scaleX(1)}
+body>header .header-cta,body>header .menu-toggle{min-height:44px;min-width:44px}
+
+/* ---------- reveal system ---------- */
+html.js .v4-rv{opacity:0;transform:translateY(26px);transition:opacity .9s var(--v4-ease),transform .9s var(--v4-ease)}
+html.js .v4-rv.is-visible{opacity:1;transform:none}
+.v4-ln{display:block;overflow:hidden;padding-bottom:.12em;margin-bottom:-.12em}
+.v4-ln>span{display:block;transform:translateY(112%);transition:transform 1.15s var(--v4-ease)}
+.v4-lines.is-visible .v4-ln>span{transform:none}
+.v4-ln:nth-child(2)>span{transition-delay:.09s}.v4-ln:nth-child(3)>span{transition-delay:.18s}.v4-ln:nth-child(4)>span{transition-delay:.27s}
+html.js .v4-lines{opacity:1!important;transform:none!important}
+
+/* product cards & figures */
+.product-card .product-image-link,.merch-photo,.place-photo .place-image,.image-frame{overflow:hidden}
+.product-card .product-image-link img,.merch-photo img{transition:transform 1.2s var(--v4-ease)}
+.product-card:hover .product-image-link img,.merch-scene:hover .merch-photo img{transform:scale(1.045)}
+.product-figure img,.vision-hero-plate img{will-change:transform}
+.text-link{display:inline-flex;align-items:center;padding-block:3px;min-height:24px;transition:color .3s var(--v4-ease),gap .3s var(--v4-ease)}
+
+/* ---------- crest with turning wheel ---------- */
+.crestx{position:relative;aspect-ratio:640/571}
+.crestx>img{display:block;width:100%;height:100%}
+.crestx>img.crestx__wheel{position:absolute;left:35.156%;top:50.963%;width:30%;height:33.625%;transform-origin:50% 50%;will-change:transform}
+footer .crestx.v4-footer-crest{width:120px;max-width:100%}
+@keyframes v4spin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+
+/* ---------- page curtain ---------- */
+#v4-curtain{position:fixed;inset:0;z-index:1000;background:var(--v4-forest);display:grid;place-items:center;pointer-events:none;clip-path:inset(100% 0 0 0);transition:clip-path .75s cubic-bezier(.76,0,.24,1)}
+#v4-curtain.cover{clip-path:inset(0 0 0 0);pointer-events:auto}
+#v4-curtain.lift{clip-path:inset(0 0 100% 0)}
+#v4-curtain .crestx{width:110px;opacity:.95}
+#v4-curtain .crestx__wheel{animation:v4spin 3.2s linear infinite}
+
+@media(prefers-reduced-motion:reduce){
+  html.js .v4-rv{opacity:1;transform:none;transition:none}
+  .v4-ln>span{transform:none;transition:none}
+  #v4-curtain{display:none}
+  body>header.v4-hide{transform:none}
+}
+/* compact, consistent header (overrides the 140px resting header) */
+body>header{min-height:76px!important;padding-top:10px;padding-bottom:10px}
+body>header .brand-lockup{width:auto!important;gap:0}
+body>header.scrolled .header-wordmark,body>header.scrolled .header-descriptor{display:block!important;max-height:none;opacity:.75}
+body>header.scrolled .header-wordmark{opacity:1}
+.header-reserve{height:0!important}
+:focus-visible{outline:2px solid #b28c50;outline-offset:3px}
+.table-scroll:focus-visible{outline-offset:6px}
+/* v4.1 AA contrast for small grey text on cream */
+main caption{color:#58635c}
+
+.vision-audiences{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:clamp(22px,4vw,44px)}
+.vision-audiences article{border-top:1px solid currentColor;padding-top:18px;display:flex;flex-direction:column;align-items:flex-start}
+.vision-audiences article h3{margin:0 0 10px}
+.vision-audiences article p{margin:0 0 18px}
+.vision-audiences article a{margin-top:auto}
+@media(max-width:760px){.vision-audiences{grid-template-columns:1fr}}
+
+/* Whisky studio plates and catalogue rhythm */
+.collection-page .cask-grid{gap:clamp(58px,6vw,94px) clamp(32px,4vw,58px)}
+.collection-page .product-card{padding-bottom:24px}
+.collection-page .product-card .product-image-link,.expression-detail .portrait-product{
+  padding:clamp(5px,.8vw,12px);
+  border:1px solid rgb(178 140 80 / 28%);
+  box-shadow:0 22px 42px -30px rgb(23 43 39 / 55%);
+}
+.collection-page .product-card .studio-panel img,.expression-detail .portrait-product img{
+  -webkit-mask-image:none;
+  mask-image:none;
+}
+.collection-page .product-card:hover .product-image-link img{transform:scale(1.018)}
+.collection-page .product-card .expression-label{margin-top:20px}
+.collection-page .range-feature-grid .product-card .expression-label{margin-top:0}
+.collection-page .cask-grid .product-card h3{margin:12px 0}
+.collection-page .product-card .text-link{min-height:44px}
+@media (min-width:1101px){
+  .collection-page .cask-grid .product-card:last-child{grid-column:2}
+}
+@media (max-width:720px){
+  .collection-page .cask-grid{row-gap:44px}
+}
+@media (prefers-reduced-motion:reduce){
+  .collection-page .product-card .product-image-link img{transition:none}
+  .collection-page .product-card:hover .product-image-link img{transform:none}
+}
+
+html.js .expression-detail .portrait-product.v4-rv{opacity:1;transition-property:transform,clip-path}
+body>header{top:env(safe-area-inset-top,0px)}
+body>footer{padding-left:max(4.4%,env(safe-area-inset-left));padding-right:max(4.4%,env(safe-area-inset-right));padding-bottom:max(30px,env(safe-area-inset-bottom))}
+@media(max-width:720px){body>footer{padding-left:max(7%,env(safe-area-inset-left));padding-right:max(7%,env(safe-area-inset-right));padding-bottom:max(28px,env(safe-area-inset-bottom))}}
+@media(max-width:960px){
+  .enhanced header #primary-nav{padding-left:max(8%,env(safe-area-inset-left));padding-right:max(8%,env(safe-area-inset-right));padding-bottom:max(40px,env(safe-area-inset-bottom))}
+  @supports not (height:100dvh){.enhanced header #primary-nav{height:100vh}}
+}
